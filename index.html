@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f0b08" />
+    <title>Sayak's Kitchen — One Service</title>
+    <meta name="description" content="One evening, one kitchen. A cinematic scroll through the hours of a single service." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=general-sans@200,300,400,500,600,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="body is-loading is-hero-active">
+    <!-- Preloader -->
+    <section class="preloader-master" aria-hidden="false">
+      <div class="preloader">
+        <div class="preloader__hold">
+          <div class="preloader__content">
+            <div class="preloader__loading">
+              <span class="preloader__span">Prepping the kitchen</span>
+              <span class="preloader__dots"></span>
+              <span class="preloader__dots"></span>
+              <span class="preloader__dots"></span>
+              <span class="preloader__dots"></span>
+            </div>
+            <div class="preloader__progress">
+              <div class="preloader__progress__bar" data-preloader-bar></div>
+              <div class="preloader__progress__num" data-preloader-num>0%</div>
+            </div>
+            <button class="preloader__enter" data-preloader-enter disabled>
+              <span>Enter Kitchen</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main logo top-left -->
+    <a href="#" class="main-logo" data-cursor-insight="Home">
+      <span class="main-logo__mark">SK</span>
+      <span class="main-logo__text">Sayak's Kitchen</span>
+    </a>
+
+    <!-- Note / letter trigger top-right -->
+    <button class="note-trigger" data-note-open data-cursor-insight="A letter">
+      <span>A letter from the chef</span>
+    </button>
+
+    <!-- Custom cursor -->
+    <div class="cursor-insight" aria-hidden="true">
+      <div class="cursor-insight__hold">
+        <div class="cursor-insight__follow">
+          <div class="cursor-insight__bg"></div>
+          <div class="cursor-insight__text"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chef's letter modal -->
+    <section class="note" aria-hidden="true" data-note>
+      <div class="note__hold">
+        <div class="note__fader">
+          <div class="note__fader__layer note__fader__soft"></div>
+        </div>
+        <div class="note__content">
+          <div class="note__texts">
+            <div class="note__title">
+              <div class="description note__descr">Before the doors open</div>
+            </div>
+            <div class="note__descr note__descr__parags">
+              <p class="parag note__parag">
+                This kitchen exists because I wanted one room in the world where the
+                clock slowed down. Where a pot could be left alone for forty minutes
+                and nobody asked it to hurry. <em>Where cooking was allowed to be the
+                quiet, stubborn thing it has always been.</em>
+              </p>
+              <p class="parag note__parag">
+                What follows is one evening. Dawn at the market, the long pause of
+                prep, first flame, the pass, a plate set down in front of a stranger.
+                Scroll slowly. Nothing here is in a rush.
+              </p>
+              <p class="parag note__parag note__sig">— Sayak</p>
+            </div>
+          </div>
+          <button class="note__close" data-note-close>
+            <div class="note__close__text">Close</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero / introduction -->
+    <section class="introduction scene-hero" data-scene="hero">
+      <div class="hero">
+        <div class="hero__hold">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              <span class="hero__title__h1">Sayak's <em>Kitchen</em></span>
+            </h1>
+            <div class="hero__subt">
+              <span class="hero__subt__dot"></span>
+              <span class="hero__subt__text">One service. One honest evening.</span>
+            </div>
+            <div class="hero__scroll">
+              <span class="hero__scroll__text">Follow the service</span>
+              <span class="hero__scroll__dot"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Ingredients — The Market -->
+    <section class="stats section-blue spacer-fs scene-ingredients" data-scene="ingredients">
+      <div class="section__inner">
+        <div class="section__number">01</div>
+        <h2 class="section__title">
+          The <em>market</em>
+        </h2>
+        <div class="section__subt">Dawn arrivals. Crates still cold from the truck.</div>
+        <p class="section__body parag">
+          A service begins before the sun does. You walk the stalls slowly, press a
+          thumb into a peach, ask the onion grower how his week went. What you choose
+          now you are going to stand behind for the next ten hours.
+        </p>
+      </div>
+    </section>
+
+    <!-- 02 Prep — Mise en Place -->
+    <section class="importance section-blue spacer-fs scene-prep" data-scene="prep">
+      <div class="section__inner">
+        <div class="section__number">02</div>
+        <h2 class="section__title">
+          Mise en <em>place</em>
+        </h2>
+        <div class="section__subt">The calm before the doors. Silence as a form of respect.</div>
+        <p class="section__body parag">
+          The stew is already on, barely whispering. Knives down, stations set, every
+          small thing exactly where a hand expects to find it. Quiet, here, is not
+          absence of work. It is work held perfectly still.
+        </p>
+      </div>
+    </section>
+
+    <!-- 03 Fire — First Flame -->
+    <section class="onclock section-blue spacer-fs scene-fire" data-scene="fire">
+      <div class="section__inner">
+        <div class="section__number">03</div>
+        <h2 class="section__title">
+          First <em>flame</em>
+        </h2>
+        <div class="section__subt">Reading the heat. Never forcing it.</div>
+        <p class="section__body parag">
+          The burner clicks, catches, settles into a low blue circle. You don't
+          argue with a pan. You watch it, learn what it wants, and meet it there. The
+          first sear of the night tells you what kind of night it will be.
+        </p>
+      </div>
+    </section>
+
+    <!-- 04 Craft — The Build -->
+    <section class="drop-cans section-blue spacer-fs scene-craft" data-scene="craft">
+      <div class="section__inner">
+        <div class="section__number">04</div>
+        <h2 class="section__title">
+          The <em>build</em>
+        </h2>
+        <div class="section__subt">Layer by layer. The long argument for patience.</div>
+        <p class="section__body parag">
+          A plate is not assembled. It is earned, in small decisions stacked on top of
+          each other: bun toasted not warmed, salt on the tomato not the rim, one
+          last turn of the pepper mill held until you can smell it.
+        </p>
+      </div>
+    </section>
+
+    <!-- 05 Rush — The Pass -->
+    <section class="the-balance section-blue spacer-fs scene-rush" data-scene="rush">
+      <div class="section__inner">
+        <div class="section__number">05</div>
+        <h2 class="section__title">
+          The <em>pass</em>
+        </h2>
+        <div class="section__subt">Service as music. Tickets as a time signature.</div>
+        <p class="section__body parag">
+          Six pans speaking at once, the printer shaking out another chit, someone
+          calling two minutes on table nine. From outside it looks like chaos. From
+          here, every movement is already in the beat the prep laid down.
+        </p>
+      </div>
+    </section>
+
+    <!-- 06 Plate — The Table -->
+    <section class="cycle section-blue spacer-fs scene-plate" data-scene="plate">
+      <div class="section__inner">
+        <div class="section__number">06</div>
+        <h2 class="section__title">
+          The <em>table</em>
+        </h2>
+        <div class="section__subt">Where it stops belonging to the kitchen.</div>
+        <p class="section__body parag">
+          A wipe of the rim, a final glance, and the plate is gone. Somewhere past the
+          pass a stranger picks up a fork. This is the part a cook never sees, and
+          the part the whole evening was for. The rest is letting go.
+        </p>
+      </div>
+    </section>
+
+    <!-- Recipe tips -->
+    <section class="recipe spacer-fs scene-recipe" data-scene="recipe">
+      <div class="section__inner">
+        <div class="section__number">07</div>
+        <h2 class="section__title">
+          Six small <em>truths</em>
+        </h2>
+        <div class="section__subt">Lessons the service leaves behind. Borrow what's useful.</div>
+        <ol class="recipe__list">
+          <li class="recipe__item" data-cursor-insight="Season with conviction">
+            <span class="recipe__num">01</span>
+            <span class="recipe__text">Salt the water like the sea, not like an apology.</span>
+          </li>
+          <li class="recipe__item" data-cursor-insight="Patience is heat">
+            <span class="recipe__num">02</span>
+            <span class="recipe__text">Let the pan come to you. Heat is patient, not hot.</span>
+          </li>
+          <li class="recipe__item" data-cursor-insight="Your tongue knows">
+            <span class="recipe__num">03</span>
+            <span class="recipe__text">Taste at every stage. Trust your tongue over the timer.</span>
+          </li>
+          <li class="recipe__item" data-cursor-insight="Acid + time">
+            <span class="recipe__num">04</span>
+            <span class="recipe__text">Acid is a seasoning. So is time.</span>
+          </li>
+          <li class="recipe__item" data-cursor-insight="Let it settle">
+            <span class="recipe__num">05</span>
+            <span class="recipe__text">Rest meat. Rest dough. Rest yourself.</span>
+          </li>
+          <li class="recipe__item" data-cursor-insight="Calm counter, calm cook">
+            <span class="recipe__num">06</span>
+            <span class="recipe__text">Clean as you go. A calm counter makes a calm cook.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 08 The Menu — horizontal scroll gallery -->
+    <section class="menu" data-menu>
+      <div class="menu__intro">
+        <div class="section__number">08</div>
+        <h2 class="section__title">Tonight's <em>menu</em></h2>
+        <div class="section__subt">Four plates. One evening. Drag or scroll.</div>
+      </div>
+      <div class="menu__viewport" data-menu-viewport>
+        <div class="menu__row" data-menu-row>
+          <article class="menu-card" data-menu-card>
+            <div class="menu-card__num">01</div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">The <em>Slow</em> Stew</h3>
+              <p class="menu-card__desc">Forty minutes of patience in a copper pot. Shortrib, thyme, the end of a bottle of red. Served with bread we baked this afternoon.</p>
+            </div>
+            <div class="menu-card__meta"><span>—</span><span>served from six</span></div>
+          </article>
+          <article class="menu-card" data-menu-card>
+            <div class="menu-card__num">02</div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">House <em>Burger</em></h3>
+              <p class="menu-card__desc">Bun toasted twice, not once. Aged cheddar laid on while the patty still speaks. Salt on the tomato, never on the plate.</p>
+            </div>
+            <div class="menu-card__meta"><span>—</span><span>all night</span></div>
+          </article>
+          <article class="menu-card" data-menu-card>
+            <div class="menu-card__num">03</div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">Cold <em>Tomato</em> Plate</h3>
+              <p class="menu-card__desc">The first thing the market sold us. Torn basil, coarse salt, olive oil from a neighbour we met twice. Nothing that wasn't in the crate at dawn.</p>
+            </div>
+            <div class="menu-card__meta"><span>—</span><span>while they last</span></div>
+          </article>
+          <article class="menu-card" data-menu-card>
+            <div class="menu-card__num">04</div>
+            <div class="menu-card__body">
+              <h3 class="menu-card__name">The <em>Last</em> Bun</h3>
+              <p class="menu-card__desc">A soft roll, a square of cold butter, flaky salt. What the kitchen eats before close. We'll sell it to you if you ask nicely.</p>
+            </div>
+            <div class="menu-card__meta"><span>—</span><span>one per table</span></div>
+          </article>
+        </div>
+        <div class="menu__progress" data-menu-progress aria-hidden="true">
+          <div class="menu__progress__bar" data-menu-progress-bar></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 The Reset — build then unbuild -->
+    <section class="reset section-blue spacer-fs scene-reset" data-scene="reset">
+      <div class="section__inner">
+        <div class="section__number">09</div>
+        <h2 class="section__title">
+          The <em>reset</em>
+        </h2>
+        <div class="section__subt">Every night, the same story: build, serve, clear.</div>
+        <p class="section__body parag">
+          A plate appears. A plate is earned. A plate is taken. A plate is returned.
+          The table forgets nothing — and remembers the rest. We'll see you again tomorrow,
+          when the market opens and the whole story starts once more.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__col">
+          <div class="footer__eyebrow">Sayak's Kitchen</div>
+          <div class="footer__mark">
+            One service ends. Another is already being prepped in the quiet.
+          </div>
+        </div>
+        <div class="footer__col footer__col--links">
+          <a href="#" class="footer__link" data-cursor-insight="Say hi">Instagram</a>
+          <a href="#" class="footer__link" data-cursor-insight="Say hi">Are.na</a>
+          <a href="#" class="footer__link" data-cursor-insight="Say hi">Email</a>
+        </div>
+        <div class="footer__col footer__col--credit">
+          <div class="footer__credit">Designed &amp; built by Sayak.</div>
+          <div class="footer__year">© 2026</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- The ONE WebGL canvas -->
+    <canvas class="webgl" data-webgl></canvas>
+
+    <!-- Section index — fixed side rail -->
+    <aside class="section-index" data-section-index aria-hidden="true">
+      <ul class="section-index__list" role="list">
+        <li class="section-index__item" data-target="hero"><span class="section-index__num">00</span><span class="section-index__label">Hero</span></li>
+        <li class="section-index__item" data-target="ingredients"><span class="section-index__num">01</span><span class="section-index__label">The Market</span></li>
+        <li class="section-index__item" data-target="prep"><span class="section-index__num">02</span><span class="section-index__label">Mise en Place</span></li>
+        <li class="section-index__item" data-target="fire"><span class="section-index__num">03</span><span class="section-index__label">First Flame</span></li>
+        <li class="section-index__item" data-target="craft"><span class="section-index__num">04</span><span class="section-index__label">The Build</span></li>
+        <li class="section-index__item" data-target="rush"><span class="section-index__num">05</span><span class="section-index__label">The Pass</span></li>
+        <li class="section-index__item" data-target="plate"><span class="section-index__num">06</span><span class="section-index__label">The Table</span></li>
+        <li class="section-index__item" data-target="recipe"><span class="section-index__num">07</span><span class="section-index__label">Six Truths</span></li>
+        <li class="section-index__item" data-target="menu"><span class="section-index__num">08</span><span class="section-index__label">The Menu</span></li>
+        <li class="section-index__item" data-target="reset"><span class="section-index__num">09</span><span class="section-index__label">The Reset</span></li>
+      </ul>
+    </aside>
+
+    <!-- Insight hotspots (one per chapter scene) -->
+    <div class="hotspots" data-hotspots>
+      <button class="hotspot" data-hotspot="market"     aria-label="Reveal insight" data-cursor-insight="Click to reveal"><span class="hotspot__dot"></span><span class="hotspot__ring"></span></button>
+      <button class="hotspot" data-hotspot="prep"       aria-label="Reveal insight" data-cursor-insight="Click to reveal"><span class="hotspot__dot"></span><span class="hotspot__ring"></span></button>
+      <button class="hotspot" data-hotspot="fire"       aria-label="Reveal insight" data-cursor-insight="Click to reveal"><span class="hotspot__dot"></span><span class="hotspot__ring"></span></button>
+      <button class="hotspot" data-hotspot="craft"      aria-label="Reveal insight" data-cursor-insight="Click to reveal"><span class="hotspot__dot"></span><span class="hotspot__ring"></span></button>
+      <button class="hotspot" data-hotspot="rush"       aria-label="Reveal insight" data-cursor-insight="Click to reveal"><span class="hotspot__dot"></span><span class="hotspot__ring"></span></button>
+      <button class="hotspot" data-hotspot="plate"      aria-label="Reveal insight" data-cursor-insight="Click to reveal"><span class="hotspot__dot"></span><span class="hotspot__ring"></span></button>
+    </div>
+
+    <!-- Insight modal -->
+    <div class="insight-modal" data-insight-modal aria-hidden="true">
+      <div class="insight-modal__fader" data-insight-modal-close></div>
+      <div class="insight-modal__content">
+        <div class="insight-modal__num" data-insight-num>00</div>
+        <p class="insight-modal__quote" data-insight-quote></p>
+        <p class="insight-modal__attrib" data-insight-attrib>— Sayak's Kitchen</p>
+        <button class="insight-modal__close" data-insight-modal-close>Close</button>
+      </div>
+    </div>
+
+    <!-- Trigger notes -->
+    <div class="trg-note trg-note--listen" data-trg="listen" aria-hidden="true">
+      <span class="trg-note__dot"></span>
+      <span class="trg-note__dot"></span>
+      <span class="trg-note__dot"></span>
+      <span class="trg-note__text">Listen</span>
+    </div>
+    <div class="trg-note trg-note--look" data-trg="look" aria-hidden="true">
+      <span class="trg-note__dot"></span>
+      <span class="trg-note__dot"></span>
+      <span class="trg-note__dot"></span>
+      <span class="trg-note__text">Look closer</span>
+    </div>
+
+    <!-- Scene crossfade veil — pulses during section swaps -->
+    <div class="scene-fader" data-scene-fader aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
